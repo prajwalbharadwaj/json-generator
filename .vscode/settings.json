@@ -54,7 +54,7 @@
     "src/**"
   ],
   "cSpell.words": [
-    "vite",
+    "",
   ],
   // Disable the default formatter, use eslint instead
   "prettier.enable": false,

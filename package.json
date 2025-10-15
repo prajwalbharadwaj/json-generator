@@ -14,9 +14,15 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
+    "@codemirror/commands": "^6.9.0",
+    "@codemirror/lang-javascript": "^6.2.4",
+    "@codemirror/lang-json": "^6.0.2",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.38.6",
     "@tailwindcss/vite": "^4.1.12",
     "@vueuse/components": "^13.8.0",
     "@vueuse/core": "^13.8.0",
+    "codemirror": "^6.0.2",
     "dayjs": "^1.11.15",
     "lodash-es": "^4.17.21",
     "pinia": "^3.0.3",
