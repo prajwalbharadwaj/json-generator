@@ -10,13 +10,6 @@ const defaultTemplate = {
     { id: 2, name: 'Bob' },
   ],
 };
-// const defaultTemplate = `{
-//   "users": [
-//   'repeat(4)',
-//     { "id": 1, "name": "Alice" },
-//     { "id": 2, "name": "Bob" }
-//   ]
-// }`;
 
 const template = ref(JSON.stringify(defaultTemplate, null, 2));
 const output = ref('');
@@ -108,23 +101,23 @@ function reset() {
         <br>
         tabSize: {{ tabSize }}
         <br>
-        <button @click="tabSize = 2">
+        <button @click="tabSize = 2, generateJson()">
           2
         </button>
-        <button @click="tabSize = 4">
+        <button @click="tabSize = 4, generateJson()">
           4
         </button>
-        <button @click="tabSize = 6">
+        <button @click="tabSize = 6, generateJson()">
           6
         </button>
-        <button @click="tabSize = 8">
+        <button @click="tabSize = 8, generateJson()">
           8
         </button>
         <br>
         <br>
         <!-- insertAtCursor('Hello from Vue 3!') -->
         <button @click="insertTextAtCursor = '{{repeat(4)}}'">
-          add {{ insertTextAtCursor }}
+          add repeat
         </button>
       </div>
       <div class="col-span-5 h-[calc(100vh-70px)] overflow-auto border border-gray-300 rounded-lg">
